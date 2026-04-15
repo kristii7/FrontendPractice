@@ -1,0 +1,26 @@
+h1 {
+ text-align: center;
+ color: brown;
+ font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+    text-align: left;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.username {
+    background-color: beige;
+    margin: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    
+}
+
+.password {
+    background-color: beige;
+    margin: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+}
